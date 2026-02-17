@@ -128,7 +128,7 @@ Content-Type: application/json
 
 !
 WEB TECH/PUT.png
-WEB TECH/POST.png
+
 ---
 
 ### 3. Delete Operation (DELETE)
